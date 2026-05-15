@@ -1,0 +1,7 @@
+weight: 0.5
+name: "Question #10.2"
+message: 'Su programa no satisface las condiciones de prueba.'
+show_output: true
+visibility: visible
+required_files:
+  - include/utec/nn/nn_flatten.h

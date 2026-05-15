@@ -1,0 +1,8 @@
+weight: 0.75
+name: "Question #2.2"
+message: 'Su programa no satisface las condiciones de prueba.'
+show_output: true
+visibility: visible
+required_files:
+  - include/utec/nn/nn_ops.h
+  - include/utec/algebra/tensor_backend.h
