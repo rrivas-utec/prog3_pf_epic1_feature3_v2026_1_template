@@ -1,4 +1,4 @@
-# Task #PF-EPIC1-Feature3: Proyecto Final - Epic 1 - Feature 3 - Capas, parametros y forward propagation
+# Task #PF-EPIC1-Feature3: Proyecto Final - Epic 1 - Feature 3 - forward propagation
 **course:** Programacion III
 **unit:** final project
 **cmake project:** prog3_pf_epic1_feature3_v2026_1
